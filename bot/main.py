@@ -9,18 +9,31 @@ load_dotenv()
 logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"), format="%(asctime)s %(levelname)s %(message)s")
 log = logging.getLogger("russia-mobile")
 
-VK_TOKEN = os.getenv("VK_TOKEN", "").strip()
+VK_TOKEN = os.getenv("vk1.a.Zv8oSUpycb84gGrGMSpWOQgnBnJfCNRWV28snNzUIuJ-y0yfvucxnGLfftEIEwy314IztCaCZx5OgiPqvhJXMR2L2zG5rExrky9ivSgRIdgiA9bgaLY_8V2HTuPhK9ca1k6OBBeSp2fk7t3P5MWYO9nrUJHJaza1TkYdv5ov99cJoAxmjsWxBQnZoyxtgBwtd7Rsnhs_-G-9TlvzLurDmA", "").strip()
 VK_API = "https://api.vk.com/method/"
 VK_VERSION = os.getenv("VK_API_VERSION", "5.199")
 OWNER_ID = int(os.getenv("OWNER_VK_ID", "897082738"))
 POLL_WAIT = int(os.getenv("POLL_WAIT", "25"))
 DB_FILE = os.getenv("ACCESS_DB", "access.sqlite3")
 
-SERVERS = {
-    "moscow": {"title": "Москва", "host": os.getenv("MOSCOW_DB_HOST", ""), "port": int(os.getenv("MOSCOW_DB_PORT", "3306")),
-               "user": os.getenv("MOSCOW_DB_USER", ""), "password": os.getenv("MOSCOW_DB_PASSWORD", ""), "database": os.getenv("MOSCOW_DB_NAME", "")},
-    "kursk": {"title": "Курск", "host": os.getenv("KURSK_DB_HOST", ""), "port": int(os.getenv("KURSK_DB_PORT", "3306")),
-              "user": os.getenv("KURSK_DB_USER", ""), "password": os.getenv("KURSK_DB_PASSWORD", ""), "database": os.getenv("KURSK_DB_NAME", "")},
+    SERVERS = {
+    "moscow": {
+        "title": "Москва",
+        "host": "178.130.53.37",
+        "port": 3306,
+        "user": "gs364792",
+        "password": "eIw17lU41Rdr",
+        "database": "gs364792"
+    },
+
+    "kursk": {
+        "title": "Курск",
+        "host": "80.242.59.112",
+        "port": 3306,
+        "user": "gs361264",
+        "password": "tPOaIewUeknk",
+        "database": "gs361264"
+    }
 }
 IDENT = re.compile(r"^[A-Za-z0-9_]+$")
 
